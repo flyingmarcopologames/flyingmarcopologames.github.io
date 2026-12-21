@@ -45,6 +45,16 @@
   .intro h1 { font-size: clamp(32px, 5.4vw, 56px); line-height: 1.08; margin: 0 0 14px; max-width: 800px; }
   .intro p { font-size: clamp(17px, 2.2vw, 21px); color: #cdd7ef; margin: 0; max-width: 680px; }
 
+  .shelf { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .shelf .wrap { display: grid; grid-template-columns: repeat(9, 1fr); gap: 12px; padding: 26px 20px; }
+  .shelf a { display: flex; flex-direction: column; align-items: center; text-align: center; color: var(--text); text-decoration: none; font-size: 14px; line-height: 1.25; }
+  .shelf img { width: 84px; height: 84px; max-width: 100%; border-radius: 20px; margin-bottom: 8px; box-shadow: 0 6px 18px rgba(10,20,50,.18); }
+  .shelf a:hover img { transform: translateY(-3px); }
+  .shelf b { margin-bottom: 4px; }
+  .shelf em, .shelf span { margin-top: auto; font-style: normal; font-size: 12px; font-weight: 700; color: var(--muted); }
+  .shelf span { background: #ffb347; color: #1a1200; border-radius: 999px; padding: 2px 8px; }
+  @media (max-width: 860px) { .shelf .wrap { grid-template-columns: repeat(3, 1fr); gap: 22px 12px; } }
+
   section { padding: 64px 0; }
   section h2 { font-size: clamp(26px, 3.4vw, 36px); margin: 0 0 26px; }
 
@@ -119,6 +129,20 @@
     <img class="logo" src="img/studio/logo-dark.png" alt="FLYINGMARCOPOLO GAMES logo" width="720" height="568">
   </div>
 </div>
+
+<nav class="shelf" aria-label="All games">
+  <div class="wrap">
+    <a href="airline-chief/"><img src="airline-chief-icon.png" alt="" width="84" height="84"><b>The Airline Chief</b><em>Out now</em></a>
+    <a href="gossip-granny/"><img src="gossip-granny/img/icon.png" alt="" width="84" height="84"><b>Gossip Granny</b><em>Out now</em></a>
+    <a href="grumpy-grandpa/"><img src="grumpy-grandpa/img/icon.png" alt="" width="84" height="84"><b>Grumpy Grandpa</b><em>Out now</em></a>
+    <a href="quarantile/"><img src="img/quarantile/icon.png" alt="" width="84" height="84"><b>Quarantile</b><em>Out now</em></a>
+    <a href="xenocodex/"><img src="xenocodex/img/icon.png" alt="" width="84" height="84"><b>XENOCODEX</b><em>Out now</em></a>
+    <a href="final-call/"><img src="img/finalcall/icon.png" alt="" width="84" height="84"><b>Final Call</b><span>Coming soon</span></a>
+    <a href="airline-rivals/"><img src="img/airline-rivals/icon.png" alt="" width="84" height="84"><b>Airline Rivals</b><span>Coming soon</span></a>
+    <a href="sssafari/"><img src="img/sssafari/icon.png" alt="" width="84" height="84"><b>Sssafari</b><span>Coming soon</span></a>
+    <a href="pyraword/"><img src="img/pyraword/icon.png" alt="" width="84" height="84"><b>Pyraword</b><span>Coming soon</span></a>
+  </div>
+</nav>
 
 <section id="games">
   <div class="wrap">
@@ -241,6 +265,10 @@
       <div class="lg"><img src="grumpy-grandpa/img/icon.png" alt=""><div><b>Grumpy Grandpa</b><a href="https://sites.google.com/view/flyingmarcopolo-games/grumpy-grandpa-privacy">Privacy policy</a></div></div>
       <div class="lg"><img src="img/quarantile/icon.png" alt=""><div><b>Quarantile</b><a href="https://sites.google.com/view/flyingmarcopolo-games/quarantile-privacy">Privacy policy</a></div></div>
       <div class="lg"><img src="xenocodex/img/icon.png" alt=""><div><b>XENOCODEX</b><a href="https://sites.google.com/view/flyingmarcopolo-games/xenocodex-privacy">Privacy policy</a></div></div>
+      <div class="lg"><img src="img/finalcall/icon.png" alt=""><div><b>Final Call</b><a href="https://sites.google.com/view/flyingmarcopolo-games/final-call-privacy">Privacy policy</a></div></div>
+      <div class="lg"><img src="img/airline-rivals/icon.png" alt=""><div><b>Airline Rivals</b><a href="airline-rivals/privacy.html">Privacy policy</a></div></div>
+      <div class="lg"><img src="img/sssafari/icon.png" alt=""><div><b>Sssafari</b><a href="sssafari/privacy.html">Privacy policy</a></div></div>
+      <div class="lg"><img src="img/pyraword/icon.png" alt=""><div><b>Pyraword</b><a href="pyraword/privacy.html">Privacy policy</a></div></div>
     </div>
     <p class="legalnote">Ads in our games are served by Google AdMob and partner networks. Advertising sellers: <a href="app-ads.txt">app-ads.txt</a></p>
   </div>
@@ -269,6 +297,10 @@
       <a href="https://sites.google.com/view/flyingmarcopolo-games/grumpy-grandpa-privacy">Privacy: Grumpy Grandpa</a>
       <a href="https://sites.google.com/view/flyingmarcopolo-games/quarantile-privacy">Privacy: Quarantile</a>
       <a href="https://sites.google.com/view/flyingmarcopolo-games/xenocodex-privacy">Privacy: XENOCODEX</a>
+      <a href="https://sites.google.com/view/flyingmarcopolo-games/final-call-privacy">Privacy: Final Call</a>
+      <a href="airline-rivals/privacy.html">Privacy: Airline Rivals</a>
+      <a href="sssafari/privacy.html">Privacy: Sssafari</a>
+      <a href="pyraword/privacy.html">Privacy: Pyraword</a>
       <a href="https://discord.gg/v6U55z464">Discord: The Airline Chief</a>
       <a href="https://www.youtube.com/@theairlinechief">YouTube: The Airline Chief</a>
     </nav>
