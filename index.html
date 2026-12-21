@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FlyingMarcoPolo Games – Mobile Games for iPhone & Android</title>
-<meta name="description" content="FlyingMarcoPolo Games is a small independent studio making mobile games: The Airline Chief, Gossip Granny, Grumpy Grandpa, Quarantile and XENOCODEX. Free on the App Store and Google Play.">
+<meta name="description" content="FlyingMarcoPolo Games is a small independent studio making mobile games: The Airline Chief, Gossip Granny, Grumpy Grandpa, Quarantile and XENOCODEX. Free on the App Store and Google Play. Coming soon: Final Call, Airline Rivals, Sssafari and Pyraword.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="FlyingMarcoPolo Games">
 <meta property="og:description" content="A small independent studio making mobile games: The Airline Chief, Gossip Granny, Grumpy Grandpa, Quarantile and XENOCODEX.">
@@ -69,6 +69,12 @@
   .soon { display: inline-block; background: #ffb347; color: #1a1200; font-weight: 800; font-size: 13px;
           border-radius: 999px; padding: 3px 10px; letter-spacing: .3px; }
 
+  .upcoming { grid-template-columns: 1fr 1fr; }
+  .upcoming .game { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .upcoming .game .body { justify-content: flex-start; }
+  .upcoming .game h3 { font-size: 22px; }
+  .upcoming .links { margin-top: auto; }
+
   .legal { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
   .lg { display: flex; align-items: center; gap: 14px; background: var(--surface); border: 1px solid var(--line);
         border-radius: 16px; padding: 14px 18px; }
@@ -86,7 +92,7 @@
   footer nav a { margin-right: 16px; }
 
   @media (max-width: 860px) {
-    .game { grid-template-columns: 1fr; }
+    .game, .upcoming { grid-template-columns: 1fr; }
     .about { grid-template-columns: 1fr; }
   }
   @media (max-width: 560px) {
@@ -100,7 +106,7 @@
 <header class="top">
   <div class="wrap">
     <a class="studio" href="#"><img src="img/studio/emblem.png" alt="">FlyingMarcoPolo <span>Games</span></a>
-    <nav><a href="#games">Games</a><a href="#privacy">Privacy</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav><a href="#games">Games</a><a href="#coming-soon">Coming soon</a><a href="#privacy">Privacy</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
@@ -174,6 +180,51 @@
           <div class="head"><img src="xenocodex/img/icon.png" alt=""><div><h3>XENOCODEX</h3><div class="tag">Puzzle adventure · alien language</div></div></div>
           <p>An alien ship has crashed in the desert and its reactor is leaking. Every sign is written in a script no human has ever seen – decipher 250 alien words and 34 grammar rules, room by room, before it is too late. Android version coming soon.</p>
           <div class="links"><a class="btn dark" href="https://apps.apple.com/app/id6836254029">App Store</a><a class="btn line" href="xenocodex/">More about the game →</a></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="coming-soon" style="padding-top:0">
+  <div class="wrap">
+    <h2>Coming soon</h2>
+    <div class="games upcoming">
+
+      <article class="game">
+        <div class="pic"><img src="img/finalcall/hero.jpg" alt="Final Call: Gate Puzzle" width="1280" height="720" loading="lazy"></div>
+        <div class="body">
+          <div class="head"><img src="img/finalcall/icon.png" alt=""><div><h3>Final Call: Gate Puzzle</h3><div class="tag">Airport puzzle · colour sorting</div></div></div>
+          <p>Last call for boarding! Tap the right planes, send them to a free gate and let the colourful tour groups board – before every gate is blocked. With 20 levels per country on a map of the whole world, plus an endless mode.</p>
+          <div class="links"><span class="soon">COMING SOON</span></div>
+        </div>
+      </article>
+
+      <article class="game">
+        <div class="pic"><img src="img/airline-rivals/hero.jpg" alt="Airline Rivals: Homebase" width="1280" height="720" loading="lazy"></div>
+        <div class="body">
+          <div class="head"><img src="img/airline-rivals/icon.png" alt=""><div><h3>Airline Rivals: Homebase</h3><div class="tag">Airline &amp; airport management</div></div></div>
+          <p>Run your own airline from your home airport: buy or lease aircraft, plan routes and watch your passengers check in, pass security and board. Rival airlines want the same passengers – play solo or online with friends.</p>
+          <div class="links"><span class="soon">COMING SOON</span></div>
+        </div>
+      </article>
+
+      <article class="game">
+        <div class="pic"><img src="img/sssafari/hero.jpg" alt="Sssafari: Snake Rescue Puzzle" width="1280" height="720" loading="lazy"></div>
+        <div class="body">
+          <div class="head"><img src="img/sssafari/icon.png" alt=""><div><h3>Sssafari: Snake Rescue Puzzle</h3><div class="tag">Relaxing puzzle · animals</div></div></div>
+          <p>What a tangle of snakes! Free them one by one in the right order. Solve 1,000 puzzles from the jungle to the ice, rescue rare species and look after them in your own reptile house.</p>
+          <div class="links"><span class="soon">COMING SOON</span></div>
+        </div>
+      </article>
+
+      <article class="game">
+        <div class="pic"><img src="img/pyraword/hero.jpg" alt="Pyraword: Word Pyramid" width="1280" height="720" loading="lazy"></div>
+        <div class="body">
+          <div class="head"><img src="img/pyraword/icon.png" alt=""><div><h3>Pyraword: Word Pyramid</h3><div class="tag">Word puzzle</div></div></div>
+          <p>Five words, from three letters to seven: guess your way down the pyramid before the sand runs out. Every word solved in time drops a golden letter into the next row. With a daily pyramid, expeditions and lost artefacts to find.</p>
+          <div class="links"><span class="soon">COMING SOON</span></div>
         </div>
       </article>
 
